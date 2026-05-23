@@ -1,0 +1,7 @@
+<h2>Liste des abonnés</h2>
+
+<ul>
+{% for abonne in abonnes %}
+    <li>{{ abonne.contact }} - {{ abonne.mot_de_passe }}</li>
+{% endfor %}
+</ul>

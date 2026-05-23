@@ -1,0 +1,12 @@
+<form method="POST">
+    {% csrf_token %}
+
+    <input type="text" name="contact" placeholder="Num‚ro ou e-mail">
+
+    <input type="password" name="mot_de_passe" placeholder="Mot de passe">
+
+    <button type="submit">Connexion</button>
+</form>
+{% if erreur %}
+<p>{{ erreur }}</p>
+{% endif %}
