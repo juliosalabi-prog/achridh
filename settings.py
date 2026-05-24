@@ -5,3 +5,4 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     ...
 ]
+ALLOWED_HOSTS = ["*"]

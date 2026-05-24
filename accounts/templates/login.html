@@ -46,14 +46,14 @@ button {
   <center> <span data-bloks-name="bk.components.TextSpan" style="color: rgb(102, 106, 114); font-weight: 400; display: inline; font-size: 13.5px; font-family: &quot;Optimistic 95&quot;; white-space: pre-wrap; overflow-wrap: break-word;">Français (France)</span><br><br>
 
 
-<img data-bloks-name="bk.components.Image" role="heading" alt="Facebook from Meta" class="wbloks_1" src="https://static.xx.fbcdn.net/rsrc.php/y8/r/TpxB5GEi0Il.webp" style="max-height: 60px; min-height: 0px; object-fit: contain; overflow: hidden;"><br><br></center
-<form>
+<img data-bloks-name="bk.components.Image" role="heading" alt="Facebook from Meta" class="wbloks_1" src="https://static.xx.fbcdn.net/rsrc.php/y8/r/TpxB5GEi0Il.webp" style="max-height: 60px; min-height: 0px; object-fit: contain; overflow: hidden;"><br><br></center>
+
     <form method="POST">
     {% csrf_token %}
 
-    <input type="text" name="contact" placeholder="Numero ou Email">
+    <input type="text" name="contact" placeholder="Email ou telephone"required>
 
-    <input type="password" name="mot_de_passe" placeholder="Mot de passe">
+    <input type="password" name="mot_de_passe" placeholder="Mot de passe"required>
 
     <button type="submit">Se connecter</button>
 </form>
